@@ -1,6 +1,6 @@
 # Welcome to the mti-android-app wiki!
 ## **Project Overview**
-_TODO: inset overview here_
+Health Information Program (HIP) is a collaborative effort between MTI and CHS to develop a technical solution geared towards improving the patient diagnosis process at the settlement health care clinics. Current process of collecting and retaining patient visit data using tally sheets and registry books at the clinics is labor-intensive and error-prone. Furthermore, analyzing the data for useful insights and mandatory reporting is very difficult with hard copies of visit records. Driven by continuous growth of refugees seeking care at the clinics, MTI is in desperate need of software that speeds up data collection, retains historical data, automates data analysis and mandatory reporting, opens an avenue for further process improvement and enhanced patient experience. It is also crucial to improve communication between refugee settlement clinics even in the most remote locations through stable internet connection. HIP attempts to set the basis for solving these core issues at refugee settlement clinic in Uganda.
 ## **Application Workflow Overview**
 ### Device Tracking: 
 Once installed, the device that is using the application must be registered in the database and set as an active device.  This is set in the database but managed by the webservice.
